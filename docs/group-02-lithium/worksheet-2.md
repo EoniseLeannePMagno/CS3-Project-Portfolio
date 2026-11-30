@@ -15,11 +15,11 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | hi| i|
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | Student | The person who requests to borrow and return sports equipment.|
+| 2 | Staff | The person responsible for managing, monitoring, and approving the borrowing and returning of sports equipment.|
+| 3 | Equipment | The sports items that students can borrow, such as basketballs, volleyballs, and other sports equipment.|
+| 4 | Requisition Form | The record containing the student's borrowing request, including the equipment requested, date of borrowing, and expected date of return.|
+| 5 | Schedule | The record of approved equipment borrowings, including the borrowing dates, return deadlines, and scheduled usage.|
 
 ### Object Evaluation
 
