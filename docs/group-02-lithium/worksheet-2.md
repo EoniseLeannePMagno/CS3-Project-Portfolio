@@ -163,12 +163,9 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 | Student	 | Association | Equipment | The student borrows available sports equipment. |
+| 2 | Student | Association | Staff | The student coordinates with the staff member when borrowing and returning equipment. |
+| 3 | Staff | Association | Equipment | The staff member manages, monitors, and updates the status of the equipment. |
 
 ### Relationship Types
 
