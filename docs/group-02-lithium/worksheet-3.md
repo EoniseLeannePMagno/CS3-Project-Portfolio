@@ -31,9 +31,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Student - Equipment | The student will borrow the equipment |
+| Student - Staff | The Student will return the equipment to the staff |
+| Staff - Equipment | the staff will claim the equipment and track them |
 
 #### C. Overall Design Explanation
 
