@@ -23,9 +23,9 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Student | The one borrowing the equipment | It stores the student's information and keeps track of the equipment they borrow. |
+| Staff | The one to permit the borrowing of the equipment | It ensures that borrowing requests are reviewed and approved by authorized personnel. |
+| Equipment | Available Equipment for borrowing | It stores equipment details, tracks its availability, and helps manage borrowed and returned items. |
 
 #### B. Explain Your Relationships
 
