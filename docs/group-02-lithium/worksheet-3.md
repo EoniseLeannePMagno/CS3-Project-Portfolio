@@ -38,4 +38,5 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+
 The three classes work together to manage the borrowing and returning of sports equipment. The Student class handles the students who request to borrow equipment, while the Staff class manages and approves the requests and monitors the equipment. The Equipment class stores information about each sports item, including its availability, quantity, and condition. Through these relationships, the system makes it easier to track borrowed and returned equipment, check availability, and manage borrowing schedules.
