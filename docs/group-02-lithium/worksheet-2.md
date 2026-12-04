@@ -43,14 +43,14 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 | Student | submits | Requisition Form |
+| 2 | Requisition Form | requests | Equipment|
+| 3 | Staff | reviews | Requisition form |
+| 4 | Staff | updates | Schedule |
+| 5 | Schedule | reserves | Equipment |
+| 6 | Staff | releases | Equipment |
+| 7 | Student | borrows/returns | Equipment |
+| 8 | Staff | updates | Equipment |
 
 ---
 
